@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ai-architect",
+  "version": "${version}",
+  "name": "AI Architect",
+  "description": "Gemini API ile metinden otomatik Minecraft yapilari ureten mimar modu.",
+  "authors": ["AI Architect"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.architect.AiArchitectClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
